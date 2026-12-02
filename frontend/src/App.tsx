@@ -1,8 +1,5 @@
-import './App.css'
-
 function App() {
-
-  return <h1 className="text-3xl font-bold underline">
+  return <h1 className="text-purple-500 text-center text-4xl font-medium">
     Hello world!
   </h1>
 }
